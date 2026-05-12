@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PrimeiroProjeto</string>
+    <string name="data_validation">Dados incorretos!</string>
+</resources>
